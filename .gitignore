@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large raw data
+loan_data (1).csv
+loan_data (2).csv
+data_raw/
+Other data set*/
+
+# Large/generated model artifacts
+*.joblib
+*.pkl
+*.h5
+*.keras
+models/
+
+# Generated monitoring/report outputs
+drift_report.json
+drift_report.md
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
